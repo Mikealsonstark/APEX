@@ -1,0 +1,15 @@
+# Normalize text files to LF in the repository, regardless of OS.
+* text=auto eol=lf
+
+# Windows scripts need CRLF so they run correctly from cmd.exe.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+
+# Binary assets — never normalize.
+*.jar binary
+*.jks binary
+*.keystore binary
+*.png binary
+*.ttf binary
+*.otf binary

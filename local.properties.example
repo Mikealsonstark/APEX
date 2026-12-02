@@ -1,0 +1,16 @@
+# Copy this file to `local.properties` (which is git-ignored) and edit it.
+#
+# Android Studio normally creates local.properties for you with the SDK path.
+# If you are building from the command line, set sdk.dir below.
+#
+# Windows example:
+# sdk.dir=C\:\\Users\\you\\AppData\\Local\\Android\\Sdk
+# macOS/Linux example:
+# sdk.dir=/Users/you/Library/Android/sdk
+
+# sdk.dir=/path/to/Android/Sdk
+
+# Optional. A free MapTiler key unlocks the dark map style used by the app.
+# Without it the app falls back to keyless OpenStreetMap tiles.
+# Create a key at https://www.maptiler.com/ and paste it here:
+maptiler.key=

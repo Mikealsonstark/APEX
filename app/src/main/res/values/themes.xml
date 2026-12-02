@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Apex" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/apex_background</item>
+    </style>
+</resources>
