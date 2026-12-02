@@ -1,5 +1,10 @@
 # Apex — "Strava, but for cars"
 
+![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
+![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-yellow.svg)
+
 A native Android app (Kotlin + Jetpack Compose) that records drives and tracks
 your **top speed**, **average speed**, **distance**, and **duration** — Strava
 for cars.
@@ -7,6 +12,23 @@ for cars.
 The app is fully offline for trip data: GPS points and stats are stored in a
 local Room database, and nothing is uploaded to a server. The only network
 traffic is map tile downloads.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/drive.jpg" width="240" alt="Live drive screen" />
+  <img src="docs/screenshots/history.jpg" width="240" alt="Trip history and garage totals" />
+  <img src="docs/screenshots/trip-detail.jpg" width="240" alt="Trip detail with route and chart" />
+  <img src="docs/screenshots/drive-vintage.jpg" width="240" alt="Minimal Vintage theme" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/highlight.png" width="420" alt="Shareable trip highlight" />
+</p>
+
+<p align="center">
+  <em>Live drive · History · Trip detail · Alternate theme · Shareable highlight</em>
+</p>
 
 ## Features
 
@@ -194,3 +216,7 @@ or backend. Clearing app data or uninstalling removes all recorded trips.
 - Optional dark tiles: [MapTiler](https://www.maptiler.com/) with your own key
 
 Please keep the attribution visible when using either provider.
+
+## License
+
+Released under the [MIT License](LICENSE).

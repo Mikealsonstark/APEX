@@ -70,7 +70,7 @@ fun SettingsScreen() {
 
         Spacer(modifier = Modifier.height(8.dp))
         Text(
-            text = "Apex • personal build\nMap data © MapTiler © OpenStreetMap contributors",
+            text = "Apex • open-source build\nMap data ${currentAttribution()}",
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
