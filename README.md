@@ -13,6 +13,23 @@ The app is fully offline for trip data: GPS points and stats are stored in a
 local Room database, and nothing is uploaded to a server. The only network
 traffic is map tile downloads.
 
+## Contents
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Requirements](#requirements)
+- [Quick start](#quick-start)
+- [Optional: dark map style (MapTiler)](#optional-dark-map-style-maptiler)
+- [Release signing](#release-signing)
+- [Project structure](#project-structure)
+- [How it works](#how-it-works)
+- [Permissions and privacy](#permissions-and-privacy)
+- [Known limitations](#known-limitations)
+- [Map data](#map-data)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## Screenshots
 
 <p align="center">
@@ -69,6 +86,9 @@ traffic is map tile downloads.
 - GPS hardware for real drive recording (the emulator can simulate locations)
 
 ## Quick start
+
+This repository contains source code, not a prebuilt APK. Build it with the
+steps below — no account, backend, or paid service is required.
 
 1. Clone or download this repository.
 2. Open the folder in Android Studio (`File > Open`) and let Gradle sync.
@@ -216,6 +236,11 @@ or backend. Clearing app data or uninstalling removes all recorded trips.
 - Optional dark tiles: [MapTiler](https://www.maptiler.com/) with your own key
 
 Please keep the attribution visible when using either provider.
+
+## Contributing
+
+Issues and pull requests are welcome. For small fixes, open a PR directly; for
+larger changes, open an issue first so the approach can be discussed.
 
 ## License
 
